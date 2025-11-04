@@ -1,0 +1,16 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+main {
+  min-height: 100vh;
+}
+.form-container {
+  min-height: 100vh;
+  border: 1px solid;
+  background-color: aliceblue;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}

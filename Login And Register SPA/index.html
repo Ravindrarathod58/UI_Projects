@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login & Register SPA</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <section class="login form-container" id="loginContainer">
+        <form action="">
+          <div class="box">
+            <label for="name">Full Name :</label>
+            <input
+              type="text"
+              name="name"
+              id="name"
+              placeholder="Eg. Ravindra Rathod"
+            />
+            <span class="error" id="nameError"></span>
+          </div>
+          <div class="box">
+            <label for="email">Email :</label>
+            <input
+              type="text"
+              name="email"
+              id="email"
+              placeholder="Eg. ravindra@example.com"
+            />
+            <span class="error" id="emailError"></span>
+          </div>
+          <div class="box">
+            <label for="password">Password :</label>
+            <input
+              type="password"
+              name="password"
+              id="password"
+              placeholder="Must be atleast 8 characters long"
+            />
+            <span class="error" id="passwordError"></span>
+          </div>
+          <div class="box">
+            <label for="confPassword">Password :</label>
+            <input
+              type="password"
+              name="confPassword"
+              id="confPassword"
+              placeholder="Same as password"
+            />
+            <span class="error" id="passwordError"></span>
+          </div>
+          <div class="box"></div>
+        </form>
+      </section>
+      <section class="register form-container" id="registerContainer"></section>
+    </main>
+  </body>
+</html>
